@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm [Your Name]
 
-<!--
-**gocool380a/gocool380a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Salesforce architect and technical manager. I've led multiple technical teams delivering enterprise systems on Salesforce, and I now focus on **AI agent security in the enterprise**, especially **Salesforce Agentforce**.
 
-Here are some ideas to get you started:
+### What I'm working on
+- 🛡️ **OWASP GenAI Security Project, Agent Control Standard (ACS):** bringing Salesforce Agentforce under an open, vendor-neutral standard for runtime agent control and observability
+- 🔍 Agentforce security architecture: indirect prompt injection paths, agent permissions, AgBOM inventories
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Background
+- 10+ Salesforce certifications
+- 18 years in enterprise architecture and technical leadership
+
+www.linkedin.com/in/gokul380
+
